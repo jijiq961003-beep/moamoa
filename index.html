@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>모아계산 – 연봉 실수령액·주휴수당·퇴직금·실업급여·대출DSR·취득세 계산기</title>
+    <meta
+      name="description"
+      content="최신 4대보험·세율 기준 연봉 실수령액, 주휴수당, 퇴직금, 실업급여, 대출 이자/DSR, 부동산 취득세를 모바일과 PC 다크 모드에서 바로 계산해 보세요."
+    />
+    <meta
+      name="keywords"
+      content="연봉 실수령액 계산기, 주휴수당 계산기, 퇴직금 계산기, 실업급여 계산기, 대출 이자 계산기, DSR 계산기, 부동산 취득세 계산기"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:site_name" content="모아계산" />
+    <meta
+      property="og:title"
+      content="모아계산 – 연봉 실수령액·주휴수당·퇴직금·실업급여·대출DSR·취득세 계산기"
+    />
+    <meta
+      property="og:description"
+      content="최신 4대보험·세율 기준 연봉 실수령액, 주휴수당, 퇴직금, 실업급여, 대출 이자/DSR, 부동산 취득세를 모바일과 PC 다크 모드에서 바로 계산해 보세요."
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="모아계산 – 연봉·주휴·퇴직·실업·대출DSR·취득세 통합 계산기"
+    />
+    <meta
+      name="twitter:description"
+      content="생활에 꼭 필요한 6가지 급여·세무·부동산·대출 계산기를 한곳에서 빠르고 정확하게 계산하세요."
+    />
+
+    <!-- Google AdSense: 배포 시 본인 게시자 ID(ca-pub-XXXXXXXXXXXXXXXX)로 교체 후 주석을 해제하세요 -->
+    <!-- <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX" /> -->
+    <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+    <!-- Fonts: Plus Jakarta Sans, Noto Sans KR, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "모아계산",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "inLanguage": "ko",
+        "description": "연봉 실수령액, 주휴수당, 퇴직금, 실업급여, 대출 이자 및 DSR, 부동산 취득세를 실시간으로 계산하는 통합 금융·세무 계산기",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        }
+      }
+    </script>
+
+    <!-- Prevent theme flash on initial load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('moacalc_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-blue-600/20 selection:text-blue-700 dark:selection:text-blue-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

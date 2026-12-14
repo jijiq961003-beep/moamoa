@@ -1,0 +1,6 @@
+{
+  "name": "모아계산 - 연봉·주휴수당·퇴직금·실업급여·대출DSR·취득세 계산기",
+  "description": "연봉 실수령액, 주휴수당, 퇴직금, 실업급여, 대출 이자 및 DSR, 부동산 취득세를 모바일과 다크 모드에서 빠르고 정확하게 계산하는 한국형 금융·세무 계산기 홈페이지입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
