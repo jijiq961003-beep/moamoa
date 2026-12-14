@@ -151,7 +151,6 @@ export default function App() {
         <AdSenseSlot
           slotId={import.meta.env.VITE_ADSENSE_SLOT_TOP as string | undefined}
           positionLabel="상단 반응형 배너"
-          onOpenGuide={() => setModalTopic('adsense')}
         />
 
         {/* Calculator Switcher & Active Panel */}
@@ -187,7 +186,6 @@ export default function App() {
         <AdSenseSlot
           slotId={import.meta.env.VITE_ADSENSE_SLOT_MID as string | undefined}
           positionLabel="중단 콘텐츠 배너"
-          onOpenGuide={() => setModalTopic('adsense')}
         />
 
         {/* Saved Calculation History */}
@@ -204,7 +202,6 @@ export default function App() {
         <AdSenseSlot
           slotId={import.meta.env.VITE_ADSENSE_SLOT_BOTTOM as string | undefined}
           positionLabel="하단 반응형 배너"
-          onOpenGuide={() => setModalTopic('adsense')}
         />
       </main>
 

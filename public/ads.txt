@@ -1,3 +1,1 @@
-# Google AdSense ads.txt 템플릿
-# 배포 전 아래 pub-0000000000000000을 본인의 애드센스 게시자 ID로 변경하세요.
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-5342941680909952, DIRECT, f08c47fec0942fa0
