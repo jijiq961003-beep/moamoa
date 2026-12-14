@@ -10,6 +10,7 @@ import { AcquisitionTaxCalculator } from './components/calculators/AcquisitionTa
 import { AdSenseSlot } from './components/AdSenseSlot';
 import { SavedHistory, type SavedRecord } from './components/SavedHistory';
 import { ReferenceSection } from './components/ReferenceSection';
+import { FaqAndAboutSection } from './components/FaqAndAboutSection';
 import { Footer } from './components/Footer';
 import { PolicyModal, type ModalTopic } from './components/PolicyModal';
 import type { CalculatorId } from './utils/calculators';
@@ -197,6 +198,9 @@ export default function App() {
 
         {/* Statutory Rates & Guide Content for SEO & AdSense Approval */}
         <ReferenceSection />
+
+        {/* FAQ & Editorial Transparency Section */}
+        <FaqAndAboutSection onOpenPolicy={setModalTopic} />
 
         {/* Bottom AdSense Slot */}
         <AdSenseSlot

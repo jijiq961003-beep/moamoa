@@ -17,7 +17,7 @@ export function Footer({ onSelectCalculator, onOpenPolicy }: FooterProps) {
               모아계산
             </p>
             <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
-              연봉 실수령액, 주휴수당, 퇴직금, 실업급여, 대출 이자·DSR, 부동산 취득세를 간편하게 확인하는 한국형 금융·세무 계산기입니다.
+              연봉 실수령액, 주휴수당, 퇴직금, 실업급여, 대출 이자·DSR, 부동산 취득세의 계산 원리와 최신 법정 기준을 함께 제공하는 한국형 금융·세무 계산 서비스입니다.
             </p>
           </div>
 
@@ -39,8 +39,15 @@ export function Footer({ onSelectCalculator, onOpenPolicy }: FooterProps) {
         </div>
 
         <div className="flex flex-col gap-3 pt-6 border-t border-slate-100 dark:border-slate-800/80 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-500 dark:text-slate-400">
-          <p>© {new Date().getFullYear()} 모아계산. 모든 계산 결과는 참고용 모의 산출치입니다.</p>
+          <p>© {new Date().getFullYear()} 모아계산. 모든 계산 결과는 최신 법령 기반의 참고용 모의 산출치입니다.</p>
           <div className="flex flex-wrap items-center gap-4">
+            <button
+              type="button"
+              onClick={() => onOpenPolicy('about')}
+              className="hover:text-slate-900 dark:hover:text-slate-200 underline-offset-4 hover:underline cursor-pointer"
+            >
+              사이트 소개 및 출처
+            </button>
             <button
               type="button"
               onClick={() => onOpenPolicy('privacy')}
@@ -54,13 +61,6 @@ export function Footer({ onSelectCalculator, onOpenPolicy }: FooterProps) {
               className="hover:text-slate-900 dark:hover:text-slate-200 underline-offset-4 hover:underline cursor-pointer"
             >
               이용약관 및 면책조항
-            </button>
-            <button
-              type="button"
-              onClick={() => onOpenPolicy('adsense')}
-              className="hover:text-slate-900 dark:hover:text-slate-200 underline-offset-4 hover:underline cursor-pointer"
-            >
-              애드센스 배포 가이드
             </button>
           </div>
         </div>

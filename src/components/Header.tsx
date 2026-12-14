@@ -32,7 +32,13 @@ export function Header({ isDark, onToggleTheme }: HeaderProps) {
             href="#reference-guide"
             className="hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0 py-1"
           >
-            적용 기준
+            산출 가이드
+          </a>
+          <a
+            href="#faq"
+            className="hover:text-slate-900 dark:hover:text-white transition-colors whitespace-nowrap shrink-0 py-1"
+          >
+            자주 묻는 질문
           </a>
           <a
             href="#saved-history"
